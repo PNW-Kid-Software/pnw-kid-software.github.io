@@ -311,6 +311,51 @@ a { color: var(--link); }
 }
 @media (max-width: 620px) { .cards { grid-template-columns: 1fr; } }
 
+/* Toys: a warm playroom shelf, so toys never read as one of the learning games */
+.toys { background: #f3e6cf; }
+@media (prefers-color-scheme: dark) { .toys { background: #241d16; } }
+.toys .kicker { color: #b5651d; }
+@media (prefers-color-scheme: dark) { .toys .kicker { color: #f0a868; } }
+.toy {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0;
+  background: var(--panel-2); border-radius: 16px; overflow: hidden; scroll-margin-top: 90px;
+  border: 2px solid rgba(0,0,0,.08);
+  box-shadow: 0 6px 18px rgba(20, 30, 50, .1), 0 14px 0 -4px #a9774a, 0 18px 0 -4px #7c5432; /* the shelf it sits on */
+  margin-bottom: 18px;
+}
+@media (prefers-color-scheme: dark) { .toy { border-color: rgba(255,255,255,.08); } }
+.toy:target { outline: 4px solid var(--yellow); outline-offset: 2px; }
+.toy-shots { display: grid; grid-template-columns: repeat(3, 1fr); background: #1b1b22; }
+.toy-shots img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 18 / 19; }
+.toy-body { padding: 20px 22px 22px; display: flex; flex-direction: column; }
+.toy-body > p { margin: 0 0 12px; }
+.toy-body .btn { align-self: flex-start; }
+.toy-body .status { margin-top: auto !important; }
+.t-toy { background: #b5651d; }
+.toy-tag {
+  position: absolute; top: 14px; left: 14px; z-index: 1; margin: 0;
+  width: 78px; height: 78px; border-radius: 50%; background: var(--red); color: #fff;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font: 600 13px/1 "Fredoka", sans-serif; text-transform: uppercase; letter-spacing: .05em;
+  transform: rotate(8deg); box-shadow: 0 0 0 4px #fff, 3px 5px 0 4px rgba(0,0,0,.2);
+}
+.toy-tag span { font-size: 26px; font-weight: 700; letter-spacing: 0; text-transform: none; margin-bottom: 2px; }
+.toy-rules { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.toy-rules li { padding: 14px 16px; border-radius: 12px; border: 2px dashed rgba(181, 101, 29, .45); font-size: 15px; color: var(--muted); }
+.toy-rules b { color: var(--ink); display: block; font-family: "Fredoka", sans-serif; font-size: 17px; }
+@media (max-width: 860px) {
+  .toy { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .toy-rules { grid-template-columns: 1fr; }
+  .toy-tag { width: 60px; height: 60px; top: 10px; left: 10px; font-size: 11px; }
+  .toy-tag span { font-size: 20px; }
+}
+
+/* The deal: a word about toys */
+.deal-note { margin: 26px 0 0; color: var(--muted); font-size: 17px; }
+.deal-note b { color: var(--ink); }
+
 /* Like when we were kids */
 .retro { background: var(--navy); color: #f3efe4; }
 .retro h2 { color: #ffe9a8; }
