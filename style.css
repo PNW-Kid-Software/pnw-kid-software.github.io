@@ -290,6 +290,7 @@ a { color: var(--link); }
 .t-feel { background: #4f86c6; }
 .t-make { background: #7a8b2f; }
 .t-bug { background: #3f8f3a; }
+.t-move { background: #1f7fa8; }
 .card-bonus { position: relative; border: 3px dashed var(--teal); }
 .shot-contain { object-fit: contain; background: #2b1a14; }
 .ribbon {
